@@ -1,0 +1,1 @@
+This is Random Password Generator made using React and JSX in this user can set the length of password he/she wants user can also add whether he /she wants to include special characters and number in password or not 
